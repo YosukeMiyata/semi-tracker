@@ -1,6 +1,6 @@
 {
   "_schema": "id: 安定ID / date: YYYY-MM-DD / title: 見出し / url: 原文リンク / source: 媒体名 / published_at: ISO8601(任意)",
-  "fetched_at": "2026-12-15T07:24:21.671190+00:00",
+  "fetched_at": "2026-12-16T04:42:22.933290+00:00",
   "sources": [
     "日経",
     "Bloomberg",
@@ -17,28 +17,364 @@
     "Tom's Hardware"
   ],
   "fetch_notes": [
-    "日経: 95件",
-    "Bloomberg: 40件",
-    "Reuters: 23件",
-    "CNBC: 20件",
-    "WSJ: 24件",
-    "日刊工業: 11件",
-    "東洋経済: 9件",
-    "日経xTECH: 6件",
+    "日経: 93件",
+    "Bloomberg: 43件",
+    "Reuters: 25件",
+    "CNBC: 18件",
+    "WSJ: 23件",
+    "日刊工業: 14件",
+    "東洋経済: 10件",
+    "日経xTECH: 4件",
     "ITmedia: 15件",
     "EE Times Japan: 20件",
-    "DigiTimes: 29件",
+    "DigiTimes: 失敗 (not well-formed (invalid token): line 83, column 64)",
     "SemiEngineering: 10件",
     "Tom's Hardware: 50件"
   ],
   "items": [
     {
-      "id": "hl-8d3aab8794cb3b07",
-      "date": "2026-12-15",
-      "title": "Push for Data Center Moratorium at Home Conflicts With Crackdown on AI Chips Abroad",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVJIZTlIN21LTm5vaFA2ckQ0Q0piSlQtbEZHam5RdHc5aVpENGlUUjlQQzdOUFNGc3B5R3JOYmxzRU5ldElHWDl2QVkwWUEzLTFTNm9RcFljTWhlbjZ5Ti12YXY5NlIyeFNveDJ3X3pDX1B2dUQ3d3FkRzVLTEtyRjRjLWcxZHVYNUdCajQ3YjhjOGVVa2FMejN5LTdjTGdYalFHVWR0cHk?oc=5",
+      "id": "hl-576b6f2b9f1c44d6",
+      "date": "2026-12-16",
+      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-16T03:53:00+00:00"
+    },
+    {
+      "id": "hl-bb2f7a71390c519c",
+      "date": "2026-12-16",
+      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T03:32:02+00:00"
+    },
+    {
+      "id": "hl-cce64cc40af66d78",
+      "date": "2026-12-16",
+      "title": "Googleの量子コンピュータがMITに 「初の商用契約」",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news088.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-16T03:30:00+00:00"
+    },
+    {
+      "id": "hl-19d2108ce24f1c79",
+      "date": "2026-12-16",
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T03:13:54+00:00"
+    },
+    {
+      "id": "hl-f84c87f5705b2e79",
+      "date": "2026-12-16",
+      "title": "EXCLUSIVE: Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEJPNzhkaF9XWFFDQXQ0R1JBcDZPS0tudV9JOGZpcTJlLXRRb21jM1lmYWRsbFlXR1UxZUlFZjQ3czhnR3ZFOTFTdHdXQUdfMFVBQW56R1UySXJlNDJGVXk0cXBpcXhXWnQ5UFNhODJiOXhfRDB1SXNBdFByZHZhaENCanVJWE9nMFlMUThfMFNoSXFFMzdjdFNEX1dvREJWX3BtMkJ0dXVXX19JZHBBSEFTeGVmNUo3UlN4OEViZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-16T03:10:06+00:00"
+    },
+    {
+      "id": "hl-51ff25e850462f77",
+      "date": "2026-12-16",
+      "title": "China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmFUQV85Q2I1am1RRnQ2WThYV1MteDlwaGFTOWdMQVc0cmNLdHVzdWdKMDc3cVIxMm0zOVZtSldmSm1kdHl5bE5PdGJSQkZlQ0U4eF9YWVpxWDV3ZVY2WkxJdUdwNHVCY0R4ZjZFVDJFcFdseE5KUm1yNWRnX0pJaUIwcmRLalNRSnpkMDd0S3ZCMjNNVTNFa2Z4TlVzT3dfckFBQ2h2R3hxU0tzQjByZHhEQQ?oc=5",
       "source": "Bloomberg",
-      "published_at": "2026-12-15T07:17:07+00:00"
+      "published_at": "2026-12-16T02:37:00+00:00"
+    },
+    {
+      "id": "hl-b222f1e2a93828d3",
+      "date": "2026-12-16",
+      "title": "プロンプトで新たな半導体材料を発見する時代へ 英新興に集まる期待",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news071.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-16T02:30:00+00:00"
+    },
+    {
+      "id": "hl-83c6c1f912e5a1e5",
+      "date": "2026-12-16",
+      "title": "AI･半導体だけじゃない？キオクシア関連の銘柄に透ける新材料 - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03Zk1nOC05dHBZQm9tTEVTSXdJcEIybFl5MlVYaFJUZXJOenJ0TkxOVWl6VmFIUERHUzRUQ1hLaUNJWElrZ0xxeVRhd3JvU3ljZ08wQlg1NA?oc=5",
+      "source": "東洋経済",
+      "published_at": "2026-12-16T02:30:00+00:00"
+    },
+    {
+      "id": "hl-303242844f25f676",
+      "date": "2026-12-16",
+      "title": "NVIDIA半導体密輸で起訴の中国企業トップが辞任、「個人的理由で」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HNzRqaEZyZDFXTG1tcExWZVI0RlRzeVZSV2xsRDlNeFZHTTkxZDk3cUVSREEwc1A4VzRPdGZnOWFyd0s1alo2NjFxVkMwb2JDd1M4aUNFQ1VLRXhncXNBSmhrQ2FWRVRSRUJtRw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-16T02:15:18+00:00"
+    },
+    {
+      "id": "hl-1f6075d6b7e145c4",
+      "date": "2026-12-16",
+      "title": "AI需要でDRAM価格が「意外な逆転」 先端品の生産優先、汎用品が高騰",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUGk3clF5VE0zYkNHSW5NNVJHMkNiUWxJRFVMbkN2cFRLT0JvbElCQ2lyZ3NMdUo5N0dsY1Z0emFzb1lWMEZCbmEzN1pKWUVvOFlxMWttTnZyNXhQOEtwbnhVRWpycF8xOEc1Mw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-16T02:00:00+00:00"
+    },
+    {
+      "id": "hl-14df90ae35ed6806",
+      "date": "2026-12-16",
+      "title": "極薄電源をパッケージに内蔵 レゾナックの次世代構想「RePLIC」",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news054.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-16T02:00:00+00:00"
+    },
+    {
+      "id": "hl-5960723bc72f5280",
+      "date": "2026-12-16",
+      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-16T01:42:00+00:00"
+    },
+    {
+      "id": "hl-128d50bbdde3aa89",
+      "date": "2026-12-16",
+      "title": "上海株寄り付き 続落で始まる 米中対立懸念で心理悪化 半導体関連に売り",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRGVYdW9McTJWVkpHMnJIU1FyTWNIMVhxaHpBLVMybWE0ajJoeXJJdUJsZV8tY0N0UWNZSWo1dnpEM3p4a2ZzS2NrNVR1alV4bUw2cWowRW5QWWZXV3lTbkhmMmNiZ0k5UWtKWQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-16T01:41:47+00:00"
+    },
+    {
+      "id": "hl-6241d3aa09982a13",
+      "date": "2026-12-16",
+      "title": "Infineonの次世代車載マイコン、CPU性能は競合比最大1.7倍",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news044.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-16T01:30:00+00:00"
+    },
+    {
+      "id": "hl-bdd48eb3c1c50566",
+      "date": "2026-12-16",
+      "title": "Nvidia Chips Worth $200 Million Found in Stolen Big-Rig Trucks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcG1LTllqMWUxclVWSXBYMWwzNWRDLTk0NVRGVDFIVVJrT2trOXR2eXpkbUV3YW1FTU9BOTRVeElKdHczT1FrWkRkdDF6SVktalltQklmYmdRTGpHY1h2TWVJbklvclItdmpRRHhvY1ljbHVFalpiaG53cnprS3FPT3FBY1NWVlVfX1hBY3hnck96Q2pHdGxHOGdVTWRRRFZrS18tRzFDSDBoWmlyWmVUd1lB?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-16T01:13:00+00:00"
+    },
+    {
+      "id": "hl-6a7b1f0b285ba988",
+      "date": "2026-12-16",
+      "title": "微量の元素添加でナトリウムイオン電池の性能向上",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news045.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-16T00:30:00+00:00"
+    },
+    {
+      "id": "hl-bff1cf549abdc22e",
+      "date": "2026-12-15",
+      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-15T22:05:49+00:00"
+    },
+    {
+      "id": "hl-a610e309be1d8f3e",
+      "date": "2026-12-15",
+      "title": "AI需要に対応「韓国SK、日本に初の半導体工場」など3本をお届けします",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iQUkyM0Y5UloxaXZpN0gyekRKQkNZcGk1d1M1bE1QcjN0eHBrZlNBNkZDNnNvVS1Ua2dWSjM0OUNlNTE2X1BXR1VnTlVZaDdWb1hqS2RqYVh5SGxBVGhXcUVpVjdlWEJwVnowRzBTV0FDbDBSOXd1WC1Ub2VXZw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T20:00:02+00:00"
+    },
+    {
+      "id": "hl-cbce51e3cb8e8ecf",
+      "date": "2026-12-15",
+      "title": "荏原、半導体装置など印タタ系に提供",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LVnIzbF9hYUE3NmE1T1hPYkU0V0NFbjJJSTVENWdiN1dfelA1ZE5OYzNCRUJKR09xQWNwVUdhWTNydm01WExfYWszU1k5TExWeWxhX0pRTWc?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-b45cafae1251da61",
+      "date": "2026-12-15",
+      "title": "キオクシア、NVIDIAとペタバイト級メモリー HBMを補完",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEUzLVpqbjByTUVFZGRzNW1xdm9USXRNamhJSnpZeVVldlNVcEM2T1Vwb2NESUZMSW00VWpCMmYxTjl0ZzlXRVhQWGJwV0hkbHVCenFYdno3aVdkMVVsQjFEcGV4N19YVWdrZGU3NTRWMWpuTDhKYzFwaVVUU05NeXZpVkR6Z28?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-a87a54d3efbe5efb",
+      "date": "2026-12-15",
+      "title": "PC時代の「ウィンテル」、量子計算機に挑む 半導体技術など活用",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pSU5lVFkwYmdjRkpLNzdORFZzd05aYzVDeEk0aUl6eGJ6b2Y3REl2TW5Gb1ZjYmRxd0hKYnVITDhtdG5PMUpCNHJGb2p5UVQyQVpyZC10Ukl1U3lkZlNZaXdxRXhESmtoYXVhcA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-9745df4946e3129b",
+      "date": "2026-12-15",
+      "title": "ダイセル、卓上工場で適時・適量生産 半導体材向け",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LN1U3LWRfOFNsSm8tMW1qamc3QWpvUmdLYTR4WF9OM0ZFVk8zajZmaGZiZ2tSdjFLVzFxcFBPeE94N2pldEE5UVBIbzBfaFJSOGVGUUY3Z0k?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-9391a1ae72fe5b32",
+      "date": "2026-12-15",
+      "title": "東大、バルブ流量制御高度化 半導体成膜装置に新技術",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lUmh6SVVoR0RENnJpMmtaVE1janlEOExHc3c1TlFHM01WR3piR05mSkVjcURPOUttT1paTV80b3F1R3poVFQ5NFpwYUtIQm5uVWV1MnBkM1Q?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-298e5def6141c24d",
+      "date": "2026-12-15",
+      "title": "独トルンプ、合成ダイヤに導電経路 レーザー加工 半導体向け",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dFpSY2Q3UzNmMjExejlxY2hOaUc3QlZoT2gtNFhGXzhJWS1rNG96MXRVUjlRd3hsMGFhSGpKTk1Tc2hYR2tzRHNUcWdJXzEyUTlxbjNVVzg?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-067e25ce3077813a",
+      "date": "2026-12-15",
+      "title": "ルネサス、シャープ亀山第2工場取得 半導体安定供給 DC周辺機器向け",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81a0Vra0lPSGdpUFE1RXRndldDMmRIQ3RTc1FwbWdJZEkwUFJvMGFNc0lucHZXVElNZzR2bldxTzZGaFBqT3RVQ3lGNFVYNS0ybGc4NG9kR3Q?oc=5",
+      "source": "日刊工業",
+      "published_at": "2026-12-15T20:00:00+00:00"
+    },
+    {
+      "id": "hl-506ee0369561a618",
+      "date": "2026-12-15",
+      "title": "NVIDIA、米規制準拠のAI半導体の対中輸出停止 ロイター報道",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRmZSeUx2eHR0Zk9TdVYtLU1Pd0NNekN4VHRQc25IbGNVdXg2U2NjczZTUS1oaHdvWG5hMzc2d3NVTmJDZm02c2ZOYkxQczhKcm9rM2NxUVhLWGRGM0s2TlE2QXNDbXpUWGF3YQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T19:33:55+00:00"
+    },
+    {
+      "id": "hl-d11789bb36f10ed2",
+      "date": "2026-12-15",
+      "title": "SK半導体工場誘致は「ラストチャンス」 宮城県の再挑戦、期限は27年夏",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKOFBXVG9JbjA4OUktNWRLZFNQSzRua3JsRm5nNzkwcS1BS2tyZzJMbHFxWnlKMHZZcjA4VEF3cmFxbmRlSGpwVEtlQzJNSEkzQm5xZDI0TEdmRFQ3dG5RNWxDX1BpUEo0QVJTSA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T16:49:00+00:00"
+    },
+    {
+      "id": "hl-b208dc9aabfb4642",
+      "date": "2026-12-15",
+      "title": "日星電気、浜松市に新拠点 医療機器・半導体市場向け開発強化へ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Db1FWa1Zub29VTGpVWUFjTVVnZ2JibDNIV2VNN2w3VUJBMjA5WHlnaDRzM3o4RlBQYTlwckNmQUZiS3ctb3VPdnBVdHBENFFDSVFzeW96Mm9fWXhsRElGRXBTTmF0Y0hqR2Q4WA?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T16:45:00+00:00"
+    },
+    {
+      "id": "hl-dbeaf6d15c0307b2",
+      "date": "2026-12-15",
+      "title": "膨らむ半導体担保のAI向け資金 ほぼ1年で32兆円超え - 日経FTザ・ワールド",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuQnd5dE5zdUhIY0dOb2xVV0o3X2hRT2tXVzNrMktWcW5KQXRQSU1nb1BnODl3V1RfUDRXeXNrUDlHWTNoWjNMYy1oY0JVM2IwR0M1dW9zd2RCQjNza2VuM3lRTDZ0YXRrYjE2U3JqZ1JMcGNQaktj?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T15:00:00+00:00"
+    },
+    {
+      "id": "hl-4d55783c42cbfd88",
+      "date": "2026-12-15",
+      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEpETkI0LUp3VGdlY0lBZE4zY3FkSW5qbkY1NlQ3S05jdTlLVGRMemQ2UXhQWTRmbDNpSDlwTDJTQk9nOE4zUmFseVVNRjVEaGZ4S0RMajJWcG5zdUUzSXdiYl9lMGhrdGRTTm5PaHc3UDdxS2ZsejhFWi1oQUdiYnFIeGE?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-15T13:17:23+00:00"
+    },
+    {
+      "id": "hl-89e8a836c684bcd8",
+      "date": "2026-12-15",
+      "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+      "source": "Tom's Hardware",
+      "published_at": "2026-12-15T13:00:00+00:00"
+    },
+    {
+      "id": "hl-4844381a5fde18dd",
+      "date": "2026-12-15",
+      "title": "The Morning Risk Report: The Dutch Are Angry at U.S. Chip Policing",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeU1iN2lCUV9nejdmb2NOOHprUUpLYVdpbnR6RGV1ZkVVY3YyaXRHdHIxaFMzdng4OXlwTWw0SjdGSWtwejluTzRmU2Z1NFdBeDJONkcya29JSkN2bWJXTkZvYjVITDJHZUNLZ1hlNDlmLWp2clc1dDI4YU1WS3poa29RV2s5b0F3TS1hM2d0SmI5eEYzdk5oS19hQml6NnVIdFQzOVlrM0ZaLVBmbG9JNUt5a3RIWVdW?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-15T12:56:00+00:00"
+    },
+    {
+      "id": "hl-769ba723708ae0f6",
+      "date": "2026-12-15",
+      "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWk1LTRMYUEwWUJLNWRIR1IzTEQwSTE4OUgxTEgwLUpGSkt3MmJOelVpdlRlSU40THRJcXJsQkI0QVk5YTM0a1pRcEI5SkJ0TW1Yb0E5NjR5RWNpblRFNDNjS3RmOVVyRVptcUZvaHdKcnItclhBR1BDS2lBcTZ5b1lvR0xKcE5EQVpSM045Wkdtd2ZPTXlBVGVMUGI4bGRvd1dIUlNnYUIyeVpqWFFER1dwdEd5UQ?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-15T11:01:57+00:00"
+    },
+    {
+      "id": "hl-08882ece3b1fcb33",
+      "date": "2026-12-15",
+      "title": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkl2ZGgtUjFWX1JEdXpoQW5uN1JQLWNNNlkxSTc2X09SLUNwS3VuaVBCek9ZU3VHV0FUb2tHeDE0RjVJVURSeGxJbS1ZcVd0ZVdRODRjZFdPbmZWMXMtc3hvYXp0bDlBclpsNGJ6WW9hVmtIYkczTElDUnYwTWM5YXBpOF9UR21LNFhCWWVBV0hyYnRhT1pPMlFXSlR5U2tNZkdDNXpabFdwTGJfOHN0Y29yVng4dw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-15T10:00:14+00:00"
+    },
+    {
+      "id": "hl-0888be86f253f2ba",
+      "date": "2026-12-15",
+      "title": "The US Must Give Nvidia a Hand in Tracking Chips",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-15T10:00:09+00:00"
+    },
+    {
+      "id": "hl-d977b3c63422a7fb",
+      "date": "2026-12-15",
+      "title": "シンガポール株15日、反落 半導体産業への懸念で 銀行株安",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PWFpUUWtBemljQ01OMkZJcG1mdC1CdmZGVmtqUTJrektrWDBsVUtDN1pNbzh2b1Y2NE1XOTYxVV9LNTlBM3ZjdUZUbGExZzNINHBGdF9HemQ4ZDVEeFVuN01mbmxZSXhlcWZmSg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T09:32:24+00:00"
+    },
+    {
+      "id": "hl-8e0f5adb093768e7",
+      "date": "2026-12-15",
+      "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-15T09:09:21+00:00"
+    },
+    {
+      "id": "hl-93d5b868207f7663",
+      "date": "2026-12-15",
+      "title": "What Comes After AXI Bridges",
+      "url": "https://semiengineering.com/what-comes-after-axi-bridges/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-15T08:15:33+00:00"
+    },
+    {
+      "id": "hl-6dec3b218b83197c",
+      "date": "2026-12-15",
+      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-15T08:03:00+00:00"
+    },
+    {
+      "id": "hl-8a322ad910da7af6",
+      "date": "2026-12-15",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+      "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+      "source": "SemiEngineering",
+      "published_at": "2026-12-15T08:01:52+00:00"
+    },
+    {
+      "id": "hl-eea5f9d4ed1a80a7",
+      "date": "2026-12-15",
+      "title": "ソニーがCIS向け新CoW積層技術、センサーウエハー裏面に複数ロジックチップ集積",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news081.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-15T07:55:00+00:00"
+    },
+    {
+      "id": "hl-8cafefa32ccf6f98",
+      "date": "2026-12-15",
+      "title": "ルネサスがシャープ亀山第2工場買収 「世界の亀山」、パワー半導体の生産拠点に",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html",
+      "source": "EE Times Japan",
+      "published_at": "2026-12-15T07:07:00+00:00"
+    },
+    {
+      "id": "hl-e86cd6d91c53c921",
+      "date": "2026-12-15",
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5",
+      "source": "Bloomberg",
+      "published_at": "2026-12-15T06:55:00+00:00"
     },
     {
       "id": "hl-92f53d3235ee64d5",
@@ -57,14 +393,6 @@
       "published_at": "2026-12-15T05:50:55+00:00"
     },
     {
-      "id": "hl-6dec3b218b83197c",
-      "date": "2026-12-15",
-      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-15T05:49:00+00:00"
-    },
-    {
       "id": "hl-1993bde51b17aa31",
       "date": "2026-12-15",
       "title": "ブロードコムなど半導体株上値重い、米時間外取引で オラクル決算で買い",
@@ -81,12 +409,12 @@
       "published_at": "2026-12-15T05:31:42+00:00"
     },
     {
-      "id": "hl-04f05c70b1b13daa",
+      "id": "hl-265129adffb9e1ed",
       "date": "2026-12-15",
-      "title": "「2026 TSMC Excellent Performance Award」を受賞 企業リリース",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00QUl5a0JOd0t3cUl4ZnV4VjRwVXZhNDMzNVRMMFBhRFNDc2lyaEEzNGdBM3k2RlFNZXMzMG9kdmFUaUU2SGJldkcwOEtCRGdHSTJfLURLOC0?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-12-15T05:07:22+00:00"
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XNGdaUzlZR2NodVQ0Y1ZsSXhaQi1yLVBtUG9lc1U5TUc4eWVBUFoxemx1SWFLREVuc2wzdEJDS2xFUDNyMFFvWllIYXFwUnpGSlc0UU1fMGhMdw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T04:54:26+00:00"
     },
     {
       "id": "hl-6bb95a490e4fb763",
@@ -105,68 +433,12 @@
       "published_at": "2026-12-15T04:30:00+00:00"
     },
     {
-      "id": "hl-55505b0def01dec2",
+      "id": "hl-d321cfee0440c755",
       "date": "2026-12-15",
-      "title": "Advantest plans to double AI chip testing capacity as demand accelerates",
-      "url": "https://www.digitimes.com/news/a20261215PD216/advantest-testing-demand-soc-capacity.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T04:29:45+00:00"
-    },
-    {
-      "id": "hl-0e86a9ee118774b1",
-      "date": "2026-12-15",
-      "title": "Samsung reportedly moves up HBM4E production to March 2027",
-      "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T04:14:25+00:00"
-    },
-    {
-      "id": "hl-deb0452c85972e41",
-      "date": "2026-12-15",
-      "title": "OpenAI launches Skydive, letting ChatGPT operate users' computers in real time",
-      "url": "https://www.digitimes.com/news/a20261215VL213/openai-chatgpt-apple-desktop-data.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T04:12:07+00:00"
-    },
-    {
-      "id": "hl-0ce6a6cc0702a2c6",
-      "date": "2026-12-15",
-      "title": "Nvidia to retain ownership of chips rented to overseas cloud operators",
-      "url": "https://www.digitimes.com/news/a20261215PD208/nvidia-chips-cloud-hardware-policy-technology.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T04:05:33+00:00"
-    },
-    {
-      "id": "hl-deedc4e00325a1ca",
-      "date": "2026-12-15",
-      "title": "Mobile SoC shipments to fall 20% in 2026 as memory costs weigh on sales",
-      "url": "https://www.digitimes.com/news/a20261215PD213/shipments-soc-sales-flagship-2026.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T03:58:26+00:00"
-    },
-    {
-      "id": "hl-aaf1165f6d6e10e5",
-      "date": "2026-12-15",
-      "title": "Nvidia-backed Nscale reportedly discussed Google chip deal",
-      "url": "https://www.digitimes.com/news/a20261215VL211/google-investment-financing-infrastructure-technology.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T03:58:07+00:00"
-    },
-    {
-      "id": "hl-afaece88c1ee71b5",
-      "date": "2026-12-15",
-      "title": "Broadcom, Toppan plan Singapore glass substrate pilot line for 2027",
-      "url": "https://www.digitimes.com/news/a20261215PD217/broadcom-glass-substrate-toppan-2027-ast.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T03:23:36+00:00"
-    },
-    {
-      "id": "hl-24b443a0a0fd0e04",
-      "date": "2026-12-15",
-      "title": "Google turns to Oracle GPUs to meet Gemini demand",
-      "url": "https://www.digitimes.com/news/a20261215VL206/google-oracle-demand-gpu-gemini.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T03:15:00+00:00"
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
+      "source": "CNBC",
+      "published_at": "2026-12-15T04:29:00+00:00"
     },
     {
       "id": "hl-2af0f5efa7f92b20",
@@ -177,44 +449,12 @@
       "published_at": "2026-12-15T03:00:00+00:00"
     },
     {
-      "id": "hl-e1dd9feacdd156bd",
-      "date": "2026-12-15",
-      "title": "G20: Trump cites TSMC Arizona fab as tariff win; Xi pushes back on trade curbs",
-      "url": "https://www.digitimes.com/news/a20261215VL207/tsmc-g20-arizona-fab-donald-trump.html?chid=10",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:58:57+00:00"
-    },
-    {
       "id": "hl-800536d5c45ead80",
       "date": "2026-12-15",
       "title": "東証前引け 日経平均は反落 AI・半導体や銀行株に売り",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DbWpPZWxLYmhQLUhjUWw4bjI4S1dhTDY4QVd4Y0JZWGRlcDRKZ0NrZVFhXzRER2U1QnBCa21aSXp6ZXRESzBDU1JQXzY0LVdhQjZzMU55bnBCVmdLbzNBM2tBNzFiR3lBMGtWag?oc=5",
       "source": "日経",
       "published_at": "2026-12-15T02:56:02+00:00"
-    },
-    {
-      "id": "hl-1d0655a80564c02d",
-      "date": "2026-12-15",
-      "title": "Samsung SDI secures 10GWh US energy storage battery order",
-      "url": "https://www.digitimes.com/news/a20261215PD206/samsung-sdi-production-materials-plant-tesla.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:45:00+00:00"
-    },
-    {
-      "id": "hl-fbfd1f1b45cdb1a0",
-      "date": "2026-12-15",
-      "title": "SK Hynix eyes first chip packaging plant in Japan",
-      "url": "https://www.digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:43:02+00:00"
-    },
-    {
-      "id": "hl-f69e95b8cea7a5d6",
-      "date": "2026-12-15",
-      "title": "Huawei's Eric Xu bets on design to outrun China's chipmaking gap",
-      "url": "https://www.digitimes.com/news/a20261215VL202/huawei-design-chairman-ascend-materials.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:30:00+00:00"
     },
     {
       "id": "hl-0a6625f947686b6b",
@@ -225,28 +465,12 @@
       "published_at": "2026-12-15T02:30:00+00:00"
     },
     {
-      "id": "hl-664dbcc7c9c6c701",
+      "id": "hl-74f320908b1199f8",
       "date": "2026-12-15",
-      "title": "画像 | スキャンダルが産業を揺るがす…エヌビディアのジェンスン･フアンCEOが辞任､〈半導体王国〉韓国が恐れるメモリー異変",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0MGlwS041eHF3cEthZ3FUdVNFUC15MmNmczJCUFVqT0VENW51RlUyS1ZjNXQtZlNTYU83RllfemdVUVJtdFc4cGdaeEdOa2FZM3dDNlBuRQ?oc=5",
-      "source": "東洋経済",
-      "published_at": "2026-12-15T02:08:04+00:00"
-    },
-    {
-      "id": "hl-e50fae9e4bf494f9",
-      "date": "2026-12-15",
-      "title": "Samsung Foundry's No. 2 lead shrinks to 0.3pp in 3Q26, SMIC closes in",
-      "url": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:04:16+00:00"
-    },
-    {
-      "id": "hl-dfb56cc43fb22020",
-      "date": "2026-12-15",
-      "title": "Nvidia's system leasing shift exposes Asus, Gigabyte to mounting AI supply chain risks",
-      "url": "https://www.digitimes.com/news/a20261215PD209/nvidia-supply-chain-asus-ai-chip-equipment.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T02:03:28+00:00"
+      "title": "日の丸半導体、復活へ導く者たち - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHRNMS1GNF9hVXpnRVdld1JrQVFxcDNEb0tHS1hickx3VDlSQ1RXTWR1TkpLWGRfbTJ4UkI0aW1aaE1EZldQS2dNUkhvVGZFUVpKXy1wR2ZFTGJPemNDb2dZaU1xVkJ1QTBabXViRGVwd3AtOEZTWEw3dE5mS1l1Rk82ZzM0WlZ4cEJ5VnNHSWlOcFUxdVd5aElPSTFENEVZcmI4bC1HQlY4bUViY2RUek5R?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T02:25:01+00:00"
     },
     {
       "id": "hl-28adc3c9109eba3f",
@@ -255,22 +479,6 @@
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news037.html",
       "source": "EE Times Japan",
       "published_at": "2026-12-15T02:00:00+00:00"
-    },
-    {
-      "id": "hl-4a2b20bfe0b7d8aa",
-      "date": "2026-12-15",
-      "title": "Huawei's 800V gambit: owning AI data center from chip to coolant",
-      "url": "https://www.digitimes.com/news/a20261215PD210/huawei-data-center-liquid-cooling-ups.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T01:53:53+00:00"
-    },
-    {
-      "id": "hl-2c28e96140c7f214",
-      "date": "2026-12-15",
-      "title": "Huawei Ascend backlog runs to late 2027 after Nvidia cutoff",
-      "url": "https://www.digitimes.com/news/a20261215PD200/ascend-huawei-nvidia-2027-chips.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-15T01:36:42+00:00"
     },
     {
       "id": "hl-4101f3903542e710",
@@ -305,12 +513,44 @@
       "published_at": "2026-12-15T01:06:22+00:00"
     },
     {
+      "id": "hl-f1ba755bee9726aa",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94ZmEyV21vbEN3M01tVi0wODZGMUFLZ2VfcUt1SWtjNkNCbkhQMENfaHQ5cXVzN293Q3JCWkRtT0xEc3NPYi1FVWY0YVMyUzZwVWpUaTdzd0gyNFlkbzZFdmM1UFB5b3dTVXo3SVphcDg5UQ?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:47:23+00:00"
+    },
+    {
       "id": "hl-f655c68eb3ae4519",
       "date": "2026-12-15",
       "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FcXdHbEVqRy1odnFiTXZHbWN0Y0ZnMzVxWHcxSjljTUpnLUtMdzA4MzQ4YXF4M3FLNndfVjV0WlJCRWNtWUFvTi1naTh0MEJSaWhnR1FvdWhMYjRzZHVsTFhR?oc=5",
       "source": "日経",
       "published_at": "2026-12-15T00:46:36+00:00"
+    },
+    {
+      "id": "hl-50bac72d2672d081",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNeEZHSzVVc1o0NUhZMUt5SFpKanhsWnEwZXBxdVpTenEtTnBVYTdHMk1mS3RSczgzVWtLRGNzaklvTzVwdG12eGxyeWs3LUZTWGdjczVSZndiaXBOUG5nVg?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:45:52+00:00"
+    },
+    {
+      "id": "hl-9a618e3bc64e84c1",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NN0hyVFhUanp4TFQ4WXhmRFdjRnN5bFJNTkNZOFNfM1h3UTRSWVlpRUo0SjRqcmFUb1YtME9wcTJVUkNkbTlJZUJ5SHpmc0syVXZva2VWM25lXzZvM1JKN0pkZHF6bmE0YnRaVXZB?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:42:22+00:00"
+    },
+    {
+      "id": "hl-328bfe4f26bfc194",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NcTZ2VGNnWGxzUzNzNmxxMS0xS0laUVI5SDQyeWFPX2FIXzF4ZkNfSGJLMU5LVHdsYUl2QnQ5YkNLbGJKd0x1Z3BoTmhSQko3R2xnWlBuZDlpQ0E1VEJCUEp6akdpRFZtaGFrN0JR?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:41:06+00:00"
     },
     {
       "id": "hl-17b202820c17e8d8",
@@ -329,20 +569,28 @@
       "published_at": "2026-12-15T00:21:34+00:00"
     },
     {
+      "id": "hl-163a767ce969265e",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dzlfMGYyVXJrcThOXzdVbW5DaWlWcFlfQXhXUC1EUXNlY2Z2enlmMERRa3MtR21zdGVCc2pLU0U1RVhPRkd6RUdVTGtWSnNSeUtJNDNBTTVOaG5MdUdaNXJGV2Rmc2Jw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:16:31+00:00"
+    },
+    {
+      "id": "hl-b9ba6667f2302b09",
+      "date": "2026-12-15",
+      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A] : 株価 : スマートチャートプラス : 日経電子版",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13cmZFa2ZNZHF3blpQaTl5aW1zaXpfOGVmQWxTMzdxZ2Y3Z1FYejdJbVpUSHZzTmExSFNiQUE1YmVtaTJMSmtNTkFlc1NEU0JGY3RQMVRzYw?oc=5",
+      "source": "日経",
+      "published_at": "2026-12-15T00:16:18+00:00"
+    },
+    {
       "id": "hl-0c64a887720a7051",
       "date": "2026-12-15",
       "title": "ｉシェアーズ 日本株 半導体メーカー トップ １０ ＥＴＦ （ＭＳＣＩ）[690A]の市場価格は「日経会社情報DIGITAL」。",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15Mi14NV96VDQ5NEItdklOZUloUFpDRWRibnVwUVY3VkhiNVFrVXYyQVNWWlBtdDR5RVdEZVV3c09qNkdwN2NYVFFtOVRTY2tRUUU4OVBGUlBWQQ?oc=5",
       "source": "日経",
       "published_at": "2026-12-15T00:13:12+00:00"
-    },
-    {
-      "id": "hl-130aa2a01e921363",
-      "date": "2026-12-15",
-      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VcXRyM3dOdVpPNGllQy1PdEFjRmcycnBoQnNaT3VFMUREUjhZQ1R1dU5XcEJFUUtDR1ZlU1JSTmdFT3ZkVVduc1JNVkZ5Sk1GRzM5TkpseElCLUx0WU5XSzNsV21TRlpiVUQ5eFlsT1lVU211?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-15T00:12:11+00:00"
     },
     {
       "id": "hl-78b76afa60536cfd",
@@ -359,254 +607,6 @@
       "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03842/113000002/",
       "source": "日経xTECH",
       "published_at": "2026-12-15T00:00:00+00:00"
-    },
-    {
-      "id": "hl-a99fc1d33c99dfcf",
-      "date": "2026-12-14",
-      "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T23:47:59+00:00"
-    },
-    {
-      "id": "hl-ed80165c600ee3c0",
-      "date": "2026-12-14",
-      "title": "半導体ブル２倍ＥＴＦ（ＯＴＣスワップ型）[682A]の市場価格は「日経会社情報DIGITAL」。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1dXdrNXMzUG1SSHdHUzlVUnlnS1pkZC01WHVIMWtlbTFmWHJNcjFUU0hVMzFxenRTVWFmaVRCQ1k3bG5jUTZmazYxOUpwQllQOW50NTR2SEdidk9VZi1mdnNHVHpvX2tL?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T23:47:57+00:00"
-    },
-    {
-      "id": "hl-84da759d4a017bb3",
-      "date": "2026-12-14",
-      "title": "China's AI chip startups face survival test as SMIC co-founder urges integrated approach",
-      "url": "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T23:37:05+00:00"
-    },
-    {
-      "id": "hl-78371edfe02f5e4d",
-      "date": "2026-12-14",
-      "title": "Qualcomm, MediaTek chip price hikes could boost Samsung's Exynos",
-      "url": "https://www.digitimes.com/news/a20261214VL217/samsung-mediatek-exynos-qualcomm-chips.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T23:36:53+00:00"
-    },
-    {
-      "id": "hl-acf43891ce288cbf",
-      "date": "2026-12-14",
-      "title": "China's 0.1nm X-ray chip tool is a yield play, not a spy machine",
-      "url": "https://www.digitimes.com/news/a20261214VL215/shanghai-metrology-chips-gaa.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T23:36:19+00:00"
-    },
-    {
-      "id": "hl-3747db027124c51e",
-      "date": "2026-12-14",
-      "title": "LG reportedly evaluates Qualcomm, Intel chips for humanoid robots",
-      "url": "https://www.digitimes.com/news/a20261214PD234/qualcomm-intel-lg-chips-lg-electronics.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T23:35:43+00:00"
-    },
-    {
-      "id": "hl-3f5ecb7a28daa70a",
-      "date": "2026-12-14",
-      "title": "SK Hynix tests SSDs to cut AI memory costs",
-      "url": "https://www.digitimes.com/news/a20261214VL222/sk-hynix-ssd-dram-testing-capacity.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T22:48:01+00:00"
-    },
-    {
-      "id": "hl-fd70d0d58e4019a0",
-      "date": "2026-12-14",
-      "title": "Blackwell in China, part 3: 126,000 GPUs, even Huawei is wired for Nvidia",
-      "url": "https://www.digitimes.com/news/a20261214VL210/nvidia-blackwell-huawei-alibaba-hardware.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T22:46:25+00:00"
-    },
-    {
-      "id": "hl-227aedc21f406919",
-      "date": "2026-12-14",
-      "title": "Blackwell in China, part 2: Alibaba logs show Nvidia B300s wearing an L20 label",
-      "url": "https://www.digitimes.com/news/a20261214VL206/alibaba-nvidia-blackwell-gpu-shanghai.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T22:46:05+00:00"
-    },
-    {
-      "id": "hl-6910cb0861438f8c",
-      "date": "2026-12-14",
-      "title": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
-      "url": "https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T22:45:14+00:00"
-    },
-    {
-      "id": "hl-21c9a5f61fada991",
-      "date": "2026-12-14",
-      "title": "Analysis: Taiwan's AI supply chain faces a delayed reckoning as US chip controls test demand resilience",
-      "url": "https://www.digitimes.com/news/a20261214VL218/taiwan-demand-supply-chain-manufacturing-infrastructure.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T22:43:47+00:00"
-    },
-    {
-      "id": "hl-7c9df2132252cdf8",
-      "date": "2026-12-14",
-      "title": "Inside Teradyne: Robots take over socket swaps in mobile chip testing",
-      "url": "https://www.digitimes.com/news/a20261214VL213/teradyne-testing-mobile-qualcomm-mediatek.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T21:41:00+00:00"
-    },
-    {
-      "id": "hl-7342c36986eb2891",
-      "date": "2026-12-14",
-      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
-      "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
-      "source": "SemiEngineering",
-      "published_at": "2026-12-14T21:36:42+00:00"
-    },
-    {
-      "id": "hl-42fcfeaa13c743cf",
-      "date": "2026-12-14",
-      "title": "世界唯一の半導体向け露光装置 ASMLの勝因は「執拗性」にあり - 日経BizGate",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ESWRudW1GMjdwS29udVdtVXZpR01UQXhIekZOQUFrdk43VFo4X0k3MEstY2pVV1FiVE1NNzFWX2lWaHZpR3lCTVNqbWdIN1ptbEc0OTRVZEdrWGVEOWw2RHZBQUx0RmlaWTBkSEhuVWg?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T21:30:00+00:00"
-    },
-    {
-      "id": "hl-32621878010bd535",
-      "date": "2026-12-14",
-      "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
-      "url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
-      "source": "SemiEngineering",
-      "published_at": "2026-12-14T21:11:08+00:00"
-    },
-    {
-      "id": "hl-3543f56dda60f85d",
-      "date": "2026-12-14",
-      "title": "マーベル株が一時7.4%高 カスタム半導体「差異化の要因」との見方",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RT1M2aTZmb1d6MktpT2ZwSUQ0b0ZtOVhzdTE4NDJYeWJtcERab0kxeEdfcUJBaU5xTEFUTFdVNFc1VE9LMERhdDdXSExGSURCeFlwSXRORnZxVlp5Q0NkdzNfVXZmRW8zSzFIVQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:25:32+00:00"
-    },
-    {
-      "id": "hl-ddb8295721a35a0f",
-      "date": "2026-12-14",
-      "title": "AWS、日本の半導体設計反映 クラウド構成公開",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zSWtOdUtpTk93R0FzbW9MbFYzZFVnR3oxRVgzeWJCSW9hSzFyM2NodDEtVWM4ejBlaHJUcFZjTUU2eVpGVmduakxmekdwR3VFYUFsTGJqc0I?oc=5",
-      "source": "日刊工業",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-bba1fc70ec32952b",
-      "date": "2026-12-14",
-      "title": "ファーウェイ半導体、ISSCC論文に研究者驚く タウ則「飛び抜けて最先端」（2ページ目） - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZEdIOGI2QzVIaXoyWXNWZ1lxUFF4ZkVhTndsOWZqX1h6eXdtcFRSTW1ZZEduSk1VLXY3TDJ6WlgyUE9XS0NrZWZndzlXcFVWN1M4YnEwQ1p4WXY5RFQwUjlKdF9ScV83UU5zd240R2YwOFVMVGRBekF5UDZrNHRFOGM0RGJNMXVHYU9xVHV0aTFoX2VlSENUcmxB?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-b3dd60063d2c35c4",
-      "date": "2026-12-14",
-      "title": "ファーウェイ半導体、ISSCC論文に研究者驚く タウ則「飛び抜けて最先端」 - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XQjlXbnJuN0hsNHRCamlWamdpRmV6NnJuZU1tMkJGbGJYaHJMNlM2RzluR1J6cXkxVVpEMDI4V011YjJTbktwcmNGTm1IeFFaVHExR3pHNEtOdjFjNGFGU0ExOV85bWRySmVVaQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-72d3fea7b505e937",
-      "date": "2026-12-14",
-      "title": "編集者の視点「人型ロボット、いよいよ半導体工場へ」",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2ZCRkJ5by1ORlE5emUyNjBqdTZnczY1TUR0VXZ4YWZFU0stZW1mVDR5d1V6bU1yUHJjWkRaUHR2RUpKNDRScUZ6MUtBWlB0ZU1LaWdmSmhSdEN5M2RlYm96OFEyb1VYRm8xYldEbFVWQjR4WDc3cFYtd0ZOUlRPZW80VkNSWUU?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-606e80bf99d35482",
-      "date": "2026-12-14",
-      "title": "レゾナック高橋社長 中国半導体「大きな市場機会だ」",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS25FSkhFX19rYjBWWndvLUF6SWE2Uld6cnlrbDZtU1V6Z1BHSVlDelNGengxVGQ3R1VpLXdieWFmeVN0TGpxcmQweU1UQUY5X0FXZ0lZdW9YYTl5WlFpaHdVRm45SXJHWGx3NE5tamF2dkE3SnNtV2dTWmZxRG15RGhxQTNFNmc?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-24cb1d1ea896f0d2",
-      "date": "2026-12-14",
-      "title": "日清製粉G株が7年ぶり高値圏 海外製粉、半導体材料加工に期待膨らむ",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemJ1V0tCVlUyaVphaXRMUEVWRkkxOVlPbmN5a3gzakZ6REpwTFNxc1JoQl9abzh6Y21BYjJkQ2VSNFlvb1dtSDc1RGVoOHFYMkxScFhkN3ZRSzBGdFRqLTZuWjV3dExGcnBhVWlSbE5BRHFIVEdFbVdpOXF2c0lwV0tSQ0I0VU5tMExVU3Znb0QxR0FFZXFNTTJ6QU9MS2s?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-20bdf6a48752443b",
-      "date": "2026-12-14",
-      "title": "韓国SK、日本に初の半導体工場 宮城に「後工程」新設へ日韓政府と調整",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WYkk0WDF4STFEZ2xIeGt2Zjl3THpEdTgwUy01ZzBGMHk5RUpHYThqc3dVX3VKX29BN1BFVE5Sc1RBZVNId1BLbjNlTmh4dXQwNU9yMmxIaDQ4VmVTOGhYcHExS05GVkhyMldnWQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T20:00:00+00:00"
-    },
-    {
-      "id": "hl-7a73161e6f242bd3",
-      "date": "2026-12-14",
-      "title": "オランダ首相が米半導体法案に反対 G20サミット、メディアにアピール",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRkp6b2RXTTI2cjZ4TUFkdTd5aU5zMnRWNDRZVURxWWt5dkp2c2ZrRHduSGZvLXNvSUxnM3JUNmpycVRuSTdXbGpOQmhjc21YMkdaNDQtTV80Q2w2TDRQN29xWlA5ZkhVN2kyTQ?oc=5",
-      "source": "日経",
-      "published_at": "2026-12-14T18:49:47+00:00"
-    },
-    {
-      "id": "hl-732089f5ffd7739a",
-      "date": "2026-12-14",
-      "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T17:11:03+00:00"
-    },
-    {
-      "id": "hl-5e8ba28d217d9cd6",
-      "date": "2026-12-14",
-      "title": "Inside Teradyne: Mobile robots take aim at cart-pushing in back-end fabs and OSATs",
-      "url": "https://www.digitimes.com/news/a20261214VL211/teradyne-mobile-robot-fab-manufacturing.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T16:40:00+00:00"
-    },
-    {
-      "id": "hl-5e5f287d9cf570f8",
-      "date": "2026-12-14",
-      "title": "Nvidia's rent-only AI model exposes a deeper dilemma in Washington's chip crackdown",
-      "url": "https://www.digitimes.com/news/a20261214VL214/nvidia-infrastructure-exports-supply-chain-equipment.html",
-      "source": "DigiTimes",
-      "published_at": "2026-12-14T16:26:00+00:00"
-    },
-    {
-      "id": "hl-4fe57f63f4bd0555",
-      "date": "2026-12-14",
-      "title": "The Dutch Are Mad at the U.S. for Policing Their China Chip Interests",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmFzS3Zfa3ZNUjFrNS12TDEyUkVHY2tMRTRibmdmbklONEpWWlFxUVVBc2ZqdG1ucmRqeW15NV93QkZraXcwSlBTN2NDVG85bXVOaEJKZ3FwLS14dnhQcUpCWVp4TzFXcTBDcDJPNlFIUmRpbTZhYWlQOWh6OGZSMjdsOFNDM0NibmdSb2tXcklqV2xzVENhNVhJd0phRkFScml1OA?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-14T15:25:00+00:00"
-    },
-    {
-      "id": "hl-0f6a73e2ce7afbe1",
-      "date": "2026-12-14",
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-14T14:32:45+00:00"
-    },
-    {
-      "id": "hl-8fbd809e2a4a905b",
-      "date": "2026-12-14",
-      "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
-      "source": "Bloomberg",
-      "published_at": "2026-12-14T13:49:09+00:00"
-    },
-    {
-      "id": "hl-29a6f061a0191d1c",
-      "date": "2026-12-14",
-      "title": "China vows to protect interests over new US quantum, chip export curbs",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0VDdXlJblVpUGdvZTV2YkZEM3dUR0VjOUtlNUxhZnRzdHhnWWJKeXNFS0wzSmowdHZjWG1sZE1uZDZqLW5sTS0tUzlra1pma0JLb1F0OWVFRXplWUcxWktPcnAxSEt2cnhpdGhMOTRhVmtHRjdXcnAxUkdXbTVlQzJUV0lsR1FQckhBNEw2QzNxUlRpeGQ0VWw0cnJqN25kamhXenNpeFpOUVJYOVNwMWxWVEI?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-14T13:28:23+00:00"
     }
   ]
 }
